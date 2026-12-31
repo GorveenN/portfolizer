@@ -1,4 +1,4 @@
-const fs = require('fs');
+import fs from 'fs';
 
 function stripModuleSyntax(code) {
   return code
