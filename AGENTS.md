@@ -15,6 +15,7 @@
      ```bash
      cd /home/gor/nixos-configuration && \
        nix flake update portfolizer && \
+       nix build .#nixosConfigurations.hetzner.config.system.build.toplevel --no-link && \
        sudo /run/current-system/sw/bin/nixos-rebuild switch --flake .#hetzner && \
        git add flake.lock && \
        git commit -m "chore: bump portfolizer" && \
